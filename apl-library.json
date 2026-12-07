@@ -1,0 +1,20 @@
+{
+  "name": "pyrekordbox",
+  "package": "pyrekordbox",
+  "version": "1.0.0",
+  "title": "مكتبة pyrekordbox — مكتبة pyrekordbox للغة APL للغة APL",
+  "description": "مكتبة pyrekordbox للغة APL. كلمات عربية للغة APL تلف حزمة pyrekordbox.",
+  "entry": "pyrekordbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyrekordbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyrekordbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyrekordbox"
+}
