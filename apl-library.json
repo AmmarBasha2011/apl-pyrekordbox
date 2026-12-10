@@ -3,7 +3,7 @@
  "package": "pyrekordbox",
  "version": "1.0.0",
  "title": "مكتبة pyrekordbox للغة APL",
- "description": "مكتبة pyrekordbox للغة APL. كلمات عربية للغة APL تلف حزمة pyrekordbox.",
+ "description": "قراءة مكتبة Rekordbox للموسيقى بأسماء عربية: التحليل والإعدادات.",
  "entry": "pyrekordbox_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
